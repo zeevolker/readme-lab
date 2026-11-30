@@ -13,7 +13,7 @@ Tiga gambar 240 × 144 px dengan komposisi yang sama. Titik hijau mengorbit, ben
 
 Chrome 158.0.8127.88, halaman HTML lokal dengan tag img. Keempat aset tampil. SMIL, CSS, dan GIF bergerak pada pengaturan standar. Alternatif statis tetap diam. Saat pengurangan gerak diemulasikan pada halaman, ketiga gambar tetap bergerak. Gunakan tautan alternatif statis untuk melihat komposisi tanpa gerak. GIF menyimpan 60 frame di dalam satu file.
 
-Status GitHub masih menunggu pengujian aktual. Pada pengujian itu, periksa apakah ketiga gambar tampil langsung di README dan amati masing-masing setidaknya selama satu siklus.
+Project owner telah memverifikasi bahwa SVG SMIL, SVG CSS keyframes, dan GIF animasi bergerak saat tampil langsung pada README GitHub.
 
 ## Reproduksi
 
@@ -21,3 +21,7 @@ Jalankan dari root laboratorium dengan Python dan Pillow.
 
     python -m pip install Pillow
     python generators/generate.py
+
+## Eksperimen lanjutan
+
+- [EXP-002 — Morphogenesis](experiments/002-morphogenesis/README.md)
