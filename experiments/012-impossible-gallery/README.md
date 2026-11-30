@@ -33,9 +33,11 @@ Unequal image widths and natural wrapping use the native composition tested in [
 
 ## Findings and limits
 
-Slip and Fold share a row on desktop. Their light and dark fields bring type and linework into the same view. Parallax takes the wider position in the next row, with a reading note about the path from crease to orbit to field. The vermilion plate closes that sequence when the reader opens the last room.
+**Synthesis Verified.** Chrome 158 validation on GitHub passed in light and dark themes at 1440 × 900, 390 × 844, and 360 × 800. Slip and Fold shared a row on desktop, as did Reading Note and Parallax. On mobile, both pairs wrapped naturally and kept the 01–04 reading order. The SVGs kept their intrinsic proportions, with no fixed-height gaps or horizontal overflow.
 
-Local Chrome checks cover light and dark surroundings, three viewport widths, natural wrapping, and disclosure. On narrow screens the reading order stays 01–04 as the pairs stack. The palette is the same in both themes. The specimen awaits validation on GitHub. The [still composition](assets/slip-static.svg) offers a motion-free view.
+Slip completed two eight-second cycles. The last room opened and closed through native disclosure with a click, a tap, or the keyboard. The [still composition](assets/slip-static.svg) opened as a separate SVG without animation.
+
+GitHub aligned the bottom edges of Reading Note and Parallax. The local preview centered them vertically. On mobile, GitHub added a 6 px gap between stacked modules. It also linked each displayed image to its asset and drew a divider beneath the masthead heading. Creative review accepted these presentation differences.
 
 Run `python generate.py` to reproduce the plates.
 
