@@ -23,14 +23,14 @@ The [generator](generate.py) uses Python's standard library to convert an explic
 python generate.py 2026-11-30T06:30:00Z --output first-light.svg
 ```
 
-The included SVG was generated for `2026-11-30T06:30:00Z`. The [manual workflow](../../.github/workflows/exp-010-temporal-identity.yml) accepts an explicit timestamp or samples UTC on the runner when the timestamp is blank. Preview is the default. Publication requires the repository owner to enable it on the default branch. The workflow commits only when the SVG changes.
+The embedded SVG shows the latest published UTC slot. The [manual workflow](../../.github/workflows/exp-010-temporal-identity.yml) accepts an explicit timestamp or samples UTC on the runner when the timestamp is blank. Preview is the default. Publication requires the repository owner to enable it on the default branch. The workflow commits only when the SVG changes.
 
 ## Findings and limits
 
-Local checks cover all 96 daily slots, including the four transitions, equivalent timezone offsets, SVG parsing, and repeatability. GitHub execution and rendering are still unverified for this specimen.
+**Manual temporal publication verified.** Two preview runs reproduced the local SVG checksums. Three publication tests produced two artwork commits. Two timestamps in the same UTC slot yielded identical SVG bytes, so the second publication test left the branch unchanged. GitHub's README preview showed the new artwork after a cache delay. The timestamp within the image is small on mobile. [Manual workflow runs](https://github.com/zeevolker/readme-lab/actions/workflows/exp-010-temporal-identity.yml?query=event%3Aworkflow_dispatch)
 
-This is time-dependent artwork. GitHub displays the last committed SVG as a snapshot, so refreshing the README does not run the generator or recompute the phase.
+**Scheduled publication remains unverified.** A bounded trial enabled the cron for the 14:52, 15:07, and 15:22 UTC slots on 30 November 2026. GitHub recorded no `schedule` runs during the observation window. The publication counter stayed at zero and Afterglow at 20:15 UTC remained the last published snapshot. The workflow returned to manual dispatch at the end of the trial. GitHub documents that scheduled events can be delayed or dropped. The cause of the absence of runs in this trial was unverified. [Schedule reference](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
 
-A future schedule could sample the runner clock at 00:07, 06:07, 12:07, and 18:07 UTC (`7 0,6,12,18 * * *`) to publish a snapshot near each phase boundary. A schedule would need a separate publication decision and a policy for delayed runs. GitHub can delay scheduled execution, so the artwork would reflect the slot sampled when generation actually runs. [GitHub scheduling reference](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
+This is time-dependent artwork. GitHub displays the last committed SVG as a snapshot. Refreshing the README does not recompute the phase.
 
 [Back to README Lab](../../README.md)

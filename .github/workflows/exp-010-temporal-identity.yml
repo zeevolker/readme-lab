@@ -1,8 +1,6 @@
 name: EXP-010 — Render temporal identity
 
 on:
-  schedule:
-    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
     inputs:
       timestamp:
@@ -27,7 +25,7 @@ concurrency:
 
 jobs:
   preview:
-    if: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish }}
+    if: ${{ !inputs.publish }}
     runs-on: ubuntu-24.04
     steps:
       - name: Open the dispatched revision
@@ -48,7 +46,7 @@ jobs:
 
   publish:
     if: >-
-      ${{ github.event_name == 'workflow_dispatch' && inputs.publish && github.actor == github.repository_owner
+      ${{ inputs.publish && github.actor == github.repository_owner
           && github.triggering_actor == github.repository_owner
           && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
     runs-on: ubuntu-24.04
@@ -84,73 +82,3 @@ jobs:
             commit -m 'experiment: update EXP-010 temporal artwork' -- "$artwork"
           git -c credential.helper= -c 'credential.helper=!gh auth git-credential' \
             push origin "HEAD:$GITHUB_REF"
-
-  scheduled_publish:
-    if: ${{ github.event_name == 'schedule' }}
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    permissions:
-      contents: write
-    steps:
-      - name: Publish within the bounded test window
-        env:
-          DEADLINE_UTC: '2026-11-30T15:32:00Z'
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          deadline_epoch=$(date -u -d "$DEADLINE_UTC" +%s)
-          before_deadline() {
-            local now
-            now=$(date -u +%s) || return 1
-            [[ $now -lt $deadline_epoch ]]
-          }
-          printf 'Scheduled job started at %s; deadline %s\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$DEADLINE_UTC"
-          if ! before_deadline; then
-            echo "Window closed before checkout."
-            exit 0
-          fi
-          git init -q .
-          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
-          git fetch --no-tags --depth=1 origin "$GITHUB_REF"
-          git -c advice.detachedHead=false checkout --detach FETCH_HEAD
-
-          experiment=experiments/010-temporal-identity
-          counter="$experiment/scheduled-publications.txt"
-          artwork="$experiment/artwork.svg"
-          if [[ ! -f "$counter" ]]; then
-            echo "Scheduled publication window has been removed."
-            exit 0
-          fi
-          IFS=' ' read -r stored_deadline count extra < "$counter"
-          if [[ $stored_deadline != "$DEADLINE_UTC" || ! $count =~ ^[0-2]$ || -n $extra ]]; then
-            echo "Scheduled publication counter does not match this window." >&2
-            exit 1
-          fi
-          if [[ $count == 2 ]]; then
-            echo "Scheduled publication limit reached (2/2)."
-            exit 0
-          fi
-
-          timestamp=$(date -u +%Y-%m-%dT%H:%M:%SZ)
-          printf 'Generated at %s\n' "$timestamp" | tee -a "$GITHUB_STEP_SUMMARY"
-          python3 "$experiment/generate.py" -- "$timestamp" | tee -a "$GITHUB_STEP_SUMMARY"
-          sha256sum "$artwork" | tee -a "$GITHUB_STEP_SUMMARY"
-          git add -- "$artwork"
-          if git diff --cached --quiet -- "$artwork"; then
-            echo "Artwork is unchanged. Scheduled publication count: $count/2." | tee -a "$GITHUB_STEP_SUMMARY"
-            exit 0
-          fi
-
-          next_count=$((count + 1))
-          printf '%s %s\n' "$DEADLINE_UTC" "$next_count" > "$counter"
-          git add -- "$counter"
-          git diff --cached --check
-          git -c user.name='github-actions[bot]' \
-            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-            commit -m 'experiment: publish scheduled EXP-010 artwork' -- "$artwork" "$counter"
-          if ! before_deadline; then
-            echo "Window closed before push."
-            exit 0
-          fi
-          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' \
-            push origin "HEAD:$GITHUB_REF"
-          printf 'Scheduled publication %s/2 published at commit %s\n' "$next_count" "$(git rev-parse HEAD)" | tee -a "$GITHUB_STEP_SUMMARY"
