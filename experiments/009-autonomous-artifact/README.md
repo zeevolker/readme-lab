@@ -16,10 +16,22 @@ Run `python generate.py` from this directory to advance one step. In a copy with
 
 ## Manual workflow
 
-The [workflow](../../.github/workflows/exp-009-autonomous-artifact.yml) is available for manual dispatch once it is on the default branch. With publication off, it advances a temporary copy and reports the population counts. With publication explicitly enabled, the repository owner can dispatch from the default branch to commit the state and artwork together. Only the publish job receives repository write permission.
+The [workflow](../../.github/workflows/exp-009-autonomous-artifact.yml) runs on manual dispatch. With publication off, it advances a temporary copy and reports the population counts. With publication explicitly enabled, the repository owner can dispatch from the default branch to commit the state and artwork together. Only the publish job receives repository write permission.
+
+## Findings
+
+**Persistent Evolution Verified.** One dry run and two persistent publication runs succeeded on GitHub. The dry run generated the next state on the runner without changing the remote branch. The two publication runs then advanced the committed field in order.
+
+| Generation | Living cells |
+| --- | ---: |
+| 0 | 394 |
+| 1 | 421 |
+| 2 | 343 |
+
+Each automated commit changed only the state JSON and artwork SVG. Both published generations matched local reproductions byte for byte, and the generation-one checksums matched the dry run. GitHub's README preview displayed generation two with 343 live cells. [Dry run](https://github.com/zeevolker/readme-lab/actions/runs/46434566134) · [First publication](https://github.com/zeevolker/readme-lab/actions/runs/46435042454) · [Second publication](https://github.com/zeevolker/readme-lab/actions/runs/46435271883)
 
 ## Limits
 
-The automaton updates when run, and the README displays the last committed SVG. The GitHub workflow has yet to be tested. An empty or stable field can keep the same cell pattern across generations, and longer cycles are possible. The design is a mathematical simulation.
+The automaton updates when run, and the README displays the last committed SVG. Scheduled execution has yet to be tested. An empty or stable field can keep the same cell pattern across generations, and longer cycles are possible. The design is a mathematical simulation.
 
 [Back to README Lab](../../README.md)
