@@ -25,6 +25,7 @@ A README is both a document and a surface with rules of its own. Working within 
 | [EXP-003 — Breaking the Grid](experiments/003-breaking-the-grid/README.md) | Modular and asymmetric layout with native markup |
 | [EXP-004 — Environmental Adaptation](experiments/004-environmental-adaptation/README.md) | Image selection by browser color preference |
 | [EXP-005 — Nonlinear Experience](experiments/005-nonlinear-experience/README.md) | Collapsible panels, keyboard interaction, and anchors |
+| [EXP-006 — Computational Canvas](experiments/006-computational-canvas/README.md) | Native 3D rendering with an STL fence and the GitHub file viewer |
 
 ## Method and scope
 
