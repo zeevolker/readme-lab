@@ -30,6 +30,7 @@ A README is both a document and a surface with rules of its own. Working within 
 | [EXP-008 — Synthetic Geography](experiments/008-synthetic-geography/README.md) | A fictional archipelago in native GitHub GeoJSON views |
 | [EXP-009 — Autonomous Artifact](experiments/009-autonomous-artifact/README.md) | A persistent cellular field advanced by a manual GitHub workflow |
 | [EXP-010 — Temporal Identity](experiments/010-temporal-identity/README.md) | Four visual phases generated from UTC time slots |
+| [EXP-011 — Anatomy of an Artificial Organism](experiments/011-artificial-organism/README.md) | A fictional anatomy archive combining motion, modular layout, themes, and disclosure |
 
 ## Method and scope
 
