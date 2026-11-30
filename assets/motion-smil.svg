@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="144" viewBox="0 0 240 144">
+  <title>Orbit and rotation study</title>
+  <rect width="240" height="144" fill="#101623"/>
+  <g fill="none" stroke="#36465C" stroke-width="2">
+    <circle cx="120" cy="72" r="52"/>
+    <path d="M68 70 L68 74 M172 70 L172 74 M120 18 L120 22 M120 122 L120 126"/>
+  </g>
+  <g transform="translate(120 72)">
+    <g class="rotor"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.6s" repeatCount="indefinite"/>
+      <g class="pulse"><animateTransform attributeName="transform" type="scale" values="1;1.35;1" dur="3.6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines=".42 0 .58 1;.42 0 .58 1"/>
+        <path d="M0 -15 L15 0 L0 15 L-15 0 Z" fill="none" stroke="#EEF4FF" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="0" cy="-8" r="2.5" fill="#EEF4FF"/>
+      </g>
+    </g>
+    <g class="orbit"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.6s" repeatCount="indefinite"/>
+      <circle cx="52" cy="0" r="5" fill="#78F5D1"/>
+    </g>
+  </g>
+</svg>

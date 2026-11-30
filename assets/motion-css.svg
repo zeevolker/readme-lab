@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="144" viewBox="0 0 240 144">
+  <title>Orbit and rotation study</title>
+  <style>
+    .rotor, .orbit, .pulse { transform-origin: 0 0; }
+    .rotor, .orbit { animation: turn 3.6s linear infinite; }
+    .pulse { animation: breathe 3.6s ease-in-out infinite; }
+    @keyframes turn { to { transform: rotate(360deg); } }
+    @keyframes breathe { 50% { transform: scale(1.35); } }
+    @media (prefers-reduced-motion: reduce) {
+      .rotor, .orbit, .pulse { animation: none; }
+    }
+  </style>
+  <rect width="240" height="144" fill="#101623"/>
+  <g fill="none" stroke="#36465C" stroke-width="2">
+    <circle cx="120" cy="72" r="52"/>
+    <path d="M68 70 L68 74 M172 70 L172 74 M120 18 L120 22 M120 122 L120 126"/>
+  </g>
+  <g transform="translate(120 72)">
+    <g class="rotor">
+      <g class="pulse">
+        <path d="M0 -15 L15 0 L0 15 L-15 0 Z" fill="none" stroke="#EEF4FF" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="0" cy="-8" r="2.5" fill="#EEF4FF"/>
+      </g>
+    </g>
+    <g class="orbit">
+      <circle cx="52" cy="0" r="5" fill="#78F5D1"/>
+    </g>
+  </g>
+</svg>
