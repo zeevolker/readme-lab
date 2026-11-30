@@ -1,36 +1,36 @@
 # EXP-004 — Environmental Adaptation
 
-Bisakah README memilih pengalaman visual yang berbeda berdasarkan preferensi tema?
+Which preference controls a theme-dependent image in a GitHub README?
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="light.svg">
-  <img src="light.svg" width="100%" alt="Komposisi abstrak bertema lingkungan: cakram biru pada kisi krem di tema terang, atau arus ungu dan orbit miring di tema gelap.">
+  <img src="light.svg" width="100%" alt="A blue disc on a cream grid in light mode, or a violet current and tilted orbit in dark mode.">
 </picture>
 
-[Terang · Solar Survey](light.svg) memakai kisi, cakram berarsir, dan bidang warna yang tersusun tegak lurus. [Gelap · Night Current](dark.svg) memakai ruang biru gelap, arus diagonal, dan orbit elips. Kedua SVG statis memakai rasio 9:4.
+[Solar Survey](light.svg) uses a grid, a hatched disc, and orthogonal blocks. [Night Current](dark.svg) uses a diagonal current and elliptical orbits on a dark field. Both SVGs are static and share a 9:4 aspect ratio.
 
-## Uji lokal
+<a name="uji-lokal"></a>
 
-Chrome 158.0.8127.88 menampilkan blok HTML README di halaman lokal. Aset yang dipilih diperiksa melalui currentSrc.
+## Method
 
-| Viewport | Terang → gelap → terang | Ukuran tampilan |
-| ---: | --- | ---: |
-| 900 px | light.svg → dark.svg → light.svg | 884 × 393 px |
-| 390 px | light.svg → dark.svg → light.svg | 374 × 166 px |
-| 360 px | light.svg → dark.svg → light.svg | 344 × 153 px |
+Local Chrome 158 tests tracked the image element's `currentSrc` at viewports of 900, 390, and 360 px. The preferred color scheme was changed while the page stayed open. A separate fallback test made both `source` conditions non-matching.
 
-Perubahan terjadi tanpa memuat ulang halaman atau mengubah markup. Saat kedua elemen source sengaja dibuat tidak cocok pada halaman uji terpisah, img memuat light.svg pada kedua preferensi. Ukuran file light.svg 1.657 byte dan dark.svg 1.840 byte.
+## Findings
 
-Untuk pengujian di GitHub, catat preferensi warna browser atau sistem dan pengaturan tema akun sebagai dua hal terpisah. Uji mode yang mengikuti sistem dan, bila tersedia, tema akun tetap yang berlawanan dengan sistem. Bandingkan tema antarmuka GitHub dengan file gambar yang benar-benar dipilih. [Dokumentasi pengaturan tema GitHub](https://docs.github.com/en/get-started/accessibility/managing-your-theme-settings)
+Locally, light → dark → light selected `light.svg` → `dark.svg` → `light.svg` without a reload or a markup change. The displayed image measured 884 × 393, 374 × 166, and 344 × 153 px at the respective widths. The fallback selected `light.svg` in both color schemes. Solar Survey is 1,657 bytes, and Night Current is 1,840 bytes.
 
-## Verifikasi project owner di GitHub
+<a name="verifikasi-project-owner-di-github"></a>
 
-| Preferensi sistem | Tema GitHub | Artwork |
+Manual validation on GitHub covered both account themes for each browser or system preference:
+
+| Browser or system preference | GitHub account theme | Selected artwork |
 | --- | --- | --- |
-| Light | Light | Solar Survey |
-| Light | Dark | Solar Survey |
-| Dark | Light | Night Current |
-| Dark | Dark | Night Current |
+| Light | Light and dark | Solar Survey |
+| Dark | Light and dark | Night Current |
 
-Perubahan tema GitHub tidak mengganti artwork. Pada lingkungan yang diuji, pilihan mengikuti preferensi warna sistem atau browser.
+## Limits
+
+In the tested GitHub environment, changing only the account theme left the artwork in place. The image followed the browser's color-scheme preference. The account theme controls how GitHub's interface looks and can be set independently. [GitHub theme settings](https://docs.github.com/en/get-started/accessibility/managing-your-theme-settings)
+
+[Back to README Lab](../../README.md)

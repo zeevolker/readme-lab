@@ -1,30 +1,52 @@
-# EXP-001 — Motion Without JavaScript
+# README Lab
 
-Tiga gambar 240 × 144 px dengan komposisi yang sama. Titik hijau mengorbit, bentuk di tengah berputar dan membesar hingga 135%, lalu kembali ke skala awal. Satu siklus berlangsung 3,6 detik tanpa kedipan.
+**Exploring GitHub README as a Creative Medium.**
+
+README Lab is an independent creative technology research lab. Its experiments ask how much a GitHub README can do with the formats and interactions it already supports. Each study pairs a small specimen with observations from the public renderer.
+
+## Research philosophy
+
+A README is both a document and a surface with rules of its own. Working within those rules makes it possible to ask focused questions about motion, layout, theming, and interaction. A behavior that survives local testing and fails on GitHub is as informative as one that works in both.
+
+## Research principles
+
+- Keep each specimen small enough to isolate the behavior under study.
+- Work with native Markdown, HTML, SVG, and image formats. Keep experimental assets and reproducible source in the repository.
+- Record failed and inconsistent behaviors with the same care as successes. Provide a static or direct route when the specimen calls for one.
+
+<a name="eksperimen-lanjutan"></a>
+
+## Experiment index
+
+| Experiment | Research focus |
+| --- | --- |
+| [EXP-001 — Motion Without JavaScript](experiments/001-motion-without-javascript/README.md) | SMIL, CSS keyframes, and GIF in an embedded image |
+| [EXP-002 — Morphogenesis](experiments/002-morphogenesis/README.md) | Continuous interpolation between SVG paths |
+| [EXP-003 — Breaking the Grid](experiments/003-breaking-the-grid/README.md) | Modular and asymmetric layout with native markup |
+| [EXP-004 — Environmental Adaptation](experiments/004-environmental-adaptation/README.md) | Image selection by browser color preference |
+| [EXP-005 — Nonlinear Experience](experiments/005-nonlinear-experience/README.md) | Collapsible panels, keyboard interaction, and anchors |
+
+## Method and scope
+
+Specimens are first observed in a local browser, then tested on GitHub.com. The notes identify the environment and use evidence suited to the question, such as sequential frames, rendered attributes, selected image sources, or measured layout. Development is AI-assisted. The research record distinguishes browser observations, automated measurements, and manual verification where relevant.
+
+The findings apply to the tested GitHub pages, browsers, and viewports. GitHub's renderer and styles, browser settings, and device behavior can change the result.
+
+## EXP-001 — Motion Without JavaScript
+
+Three images share one composition. A mint point orbits a rotating diamond that grows to 135% and returns to its starting size over 3.6 seconds.
 
 | SVG · SMIL | SVG · CSS keyframes | Animated GIF |
 | --- | --- | --- |
-| ![Belah ketupat berputar dan berubah skala dengan titik hijau mengorbit, versi SMIL](assets/motion-smil.svg) | ![Belah ketupat berputar dan berubah skala dengan titik hijau mengorbit, versi CSS](assets/motion-css.svg) | ![Belah ketupat berputar dan berubah skala dengan titik hijau mengorbit, versi GIF](assets/motion.gif) |
-| 1.144 byte | 1.148 byte | 133.761 byte |
+| ![Rotating diamond and orbiting mint point, SMIL version](assets/motion-smil.svg) | ![Rotating diamond and orbiting mint point, CSS keyframes version](assets/motion-css.svg) | ![Rotating diamond and orbiting mint point, GIF version](assets/motion.gif) |
+| 1,144 bytes | 1,148 bytes | 133,761 bytes |
 
-[Alternatif statis (SVG, 732 byte)](assets/motion-static.svg)
+[Static version](assets/motion-static.svg) · [Experiment notes and source](experiments/001-motion-without-javascript/README.md)
 
-## Pengujian lokal
+<a name="pengujian-lokal"></a>
 
-Chrome 158.0.8127.88, halaman HTML lokal dengan tag img. Keempat aset tampil. SMIL, CSS, dan GIF bergerak pada pengaturan standar. Alternatif statis tetap diam. Saat pengurangan gerak diemulasikan pada halaman, ketiga gambar tetap bergerak. Gunakan tautan alternatif statis untuk melihat komposisi tanpa gerak. GIF menyimpan 60 frame di dalam satu file.
+All three images animated when embedded on this GitHub README in Chrome. The experiment notes describe the local comparison, including reduced-motion emulation.
 
-Project owner telah memverifikasi bahwa SVG SMIL, SVG CSS keyframes, dan GIF animasi bergerak saat tampil langsung pada README GitHub.
+<a name="reproduksi"></a>
 
-## Reproduksi
-
-Jalankan dari root laboratorium dengan Python dan Pillow.
-
-    python -m pip install Pillow
-    python generators/generate.py
-
-## Eksperimen lanjutan
-
-- [EXP-002 — Morphogenesis](experiments/002-morphogenesis/README.md)
-- [EXP-003 — Breaking the Grid](experiments/003-breaking-the-grid/README.md)
-- [EXP-004 — Environmental Adaptation](experiments/004-environmental-adaptation/README.md)
-- [EXP-005 — Nonlinear Experience](experiments/005-nonlinear-experience/README.md)
+The [generator](generators/generate.py) rebuilds the four assets with Python and Pillow.

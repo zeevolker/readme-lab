@@ -1,89 +1,100 @@
 # EXP-005 — Nonlinear Experience
 
-Satu bentuk, tiga cara membaca. Mulai dari jalur mana pun, lalu ikuti tautan di dalam panel atau kembali untuk membuka jalur lain.
+One shape, three ways to read it. Can native README interactions let readers choose their own route through a specimen?
 
 <a name="exp005-routes"></a>
 
-[Observe](#exp005-observe) · [Deconstruct](#exp005-deconstruct) · [Reconstruct](#exp005-reconstruct) · [Langsung ke titik sambung](#exp005-joint-map)
+[Observe](#exp005-observe) · [Deconstruct](#exp005-deconstruct) · [Reconstruct](#exp005-reconstruct) · [Jump to the joint map](#exp005-joint-map)
 
-Ketiga ringkasan di bawah juga bisa dibuka langsung. Tautan terakhir mengarah ke panel bersarang yang mula-mula tertutup.
+Open any route using its panel label. The index and cross-links test what happens when their destination is still closed.
 
 <details>
 
-<summary><img src="assets/observe.svg" width="56" height="24" alt=""> <strong>Observe</strong> · Lihat bentuk utuh</summary>
+<summary><img src="assets/observe.svg" width="56" height="24" alt=""> <strong>Observe</strong> · Read the whole form</summary>
 
 <a name="exp005-observe"></a>
 
-### Bentuk utuh
+<a name="bentuk-utuh"></a>
 
-<img src="assets/observe.svg" width="100%" alt="Tiga fragmen berwarna bertemu pada satu pusat dan membentuk simpul asimetris.">
+### The whole form
 
-Ikuti lengkung ungu ke pusat, lalu perhatikan **ruang kosong** yang tertinggal di antara tiga bagian.
+<img src="assets/observe.svg" width="100%" alt="Three colored fragments meet at a center to form an asymmetric knot.">
 
-[Urai bentuk → Deconstruct](#exp005-deconstruct) · [Kembali ke jalur](#exp005-routes)
+Follow the violet curve toward the center and notice the **negative space** between the fragments.
+
+[Take it apart → Deconstruct](#exp005-deconstruct) · [Back to routes](#exp005-routes)
 
 </details>
 
 <details>
 
-<summary><strong>Deconstruct</strong> · Pisahkan fragmennya</summary>
+<summary><strong>Deconstruct</strong> · Separate the fragments</summary>
 
 <a name="exp005-deconstruct"></a>
 
-### Tiga fragmen
+<a name="tiga-fragmen"></a>
 
-![Lengkung ungu, garis patah mint, dan busur kuning terpisah pada tiga sumbu.](assets/deconstruct.svg)
+### Three fragments
 
-1. **Lengkung** mengarahkan mata ke pusat.
-2. **Garis patah** memberi perubahan arah.
-3. **Busur pendek** menetapkan batas bentuk.
+![A violet curve, a mint angle, and a yellow arc separated along three axes.](assets/deconstruct.svg)
+
+1. The **curve** draws the eye toward the center.
+2. The **angle** changes direction.
+3. The **short arc** gives the form an edge.
 
 <details>
 
-<summary><strong>Peta sambungan</strong> · Buka lapisan kedua</summary>
+<summary><strong>Joint map</strong> · Open the second layer</summary>
 
 <a name="exp005-joint-map"></a>
 
-#### Titik sambung
+<a name="titik-sambung"></a>
 
-Gunakan pusat sebagai titik `(0, 0)`. Pertahankan jarak antarujung agar bentuk masih terbaca ketika salah satu fragmen dipindahkan.
+#### The joint
 
-[Susun kembali → Reconstruct](#exp005-reconstruct) · [Kembali ke jalur](#exp005-routes)
+Use the center as `(0, 0)`. Keep the space between the endpoints so the shape remains legible when a fragment moves.
+
+[Put it together → Reconstruct](#exp005-reconstruct) · [Back to routes](#exp005-routes)
 
 </details>
 
-[Lihat bentuk utuh → Observe](#exp005-observe)
+[See the whole form → Observe](#exp005-observe)
 
 </details>
 
 <details>
 
-<summary><strong>Reconstruct</strong> · Ubah susunannya</summary>
+<summary><strong>Reconstruct</strong> · Change the arrangement</summary>
 
 <a name="exp005-reconstruct"></a>
 
-### Susunan baru
+<a name="susunan-baru"></a>
 
-![Tiga fragmen yang sama disusun ulang dari kiri bawah ke kanan atas.](assets/reconstruct.svg)
+### A new arrangement
 
-Pertahankan lengkung. Pindahkan garis patah ke sisi berlawanan, lalu putar busur hingga ritmenya berpindah dari pusat ke diagonal.
+![The same three fragments arranged along a diagonal from lower left to upper right.](assets/reconstruct.svg)
 
-[Periksa sambungan](#exp005-joint-map) · [Bandingkan dengan Observe](#exp005-observe) · [Kembali ke jalur](#exp005-routes)
+Keep the curve. Move the angle to the opposite side and rotate the arc to shift the rhythm from the center to the diagonal.
+
+[Check the joint](#exp005-joint-map) · [Compare with Observe](#exp005-observe) · [Back to routes](#exp005-routes)
 
 </details>
 
-## Uji lokal
+<a name="uji-lokal"></a>
 
-Uji memakai hasil render cmark-gfm di Chrome 158.0.8127.88, dengan viewport 900, 390, dan 360 px. Panel utama dan panel bersarang dapat dibuka dan ditutup dengan klik atau sentuhan. Judul, daftar, penekanan, kode sebaris, dan artwork dirender di dalam panel. Thumbnail di dalam summary juga membuka dan menutup Observe.
+## Method
 
-Di desktop, Tab melewati empat tautan indeks lalu mencapai summary Observe. Enter membuka panel dan Spasi menutupnya. Tautan kembali mengarah ke indeks. Tidak terdeteksi overflow horizontal pada ukuran yang diuji.
+Chrome 158 showed a local cmark-gfm render at 900, 390, and 360 px. The public GitHub README was tested at 1,440 × 900, 390 × 844, and 360 × 800 using clicks, emulated taps, and keyboard input. The automated tests read the rendered attributes, URL fragments, scroll positions, and computed visibility. Direct links were tested in fresh browser contexts. Manual validation agreed with the automated findings.
 
-| Viewport | Tautan ke panel tertutup | Tautan ke target bersarang | URL langsung ke target bersarang |
-| ---: | --- | --- | --- |
-| 900 px | Membuka panel | Membuka kedua panel | Membuka kedua panel |
-| 390 px | Membuka panel | Membuka kedua panel | Membuka kedua panel |
-| 360 px | Membuka panel | Membuka kedua panel | Membuka kedua panel |
+## Findings
 
-Jika host atau browser tidak membuka target tertutup dari tautannya, gunakan judul panel yang sesuai. Hasil di atas berasal dari fixture lokal dan belum mencakup sanitasi atau navigasi GitHub.
+- **Panels and keyboard.** The three panels opened and closed independently. The nested panel revealed its heading, inline code, and links. Markdown and artwork rendered, and Tab, Enter, and Space operated Observe. Measured text was at least 16 px, with no horizontal overflow in the tested views.
+- **Thumbnail.** In the local render, clicking the image toggled Observe. On GitHub, the image was wrapped in a link to its SVG. Activating it opened the file from either panel state.
+- **Cross-links.** In the local render, a fragment could reveal one or both closed panels. On GitHub, the fragment and scroll position could change while the destination stayed hidden. In one desktop run, the Deconstruct link moved the page from 692 to 923 px without opening the panel.
+- **Direct links.** A fresh local load revealed both panels. On GitHub, the source fragment `#exp005-joint-map` left both panels closed. GitHub exposed the target as `user-content-exp005-joint-map` in the DOM. A direct link using that spelling briefly opened both panels on desktop before they closed, stayed open in the 360 px run, and gave mixed results across the 390 px runs.
 
-Uji GitHub berikutnya perlu memeriksa hasil penyaringan HTML, gambar di dalam `summary`, dan perilaku tautan ketika target berada di dalam dua panel tertutup. [Dokumentasi panel lipat GitHub](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections) · [Dokumentasi anchor kustom GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting/basic-writing-and-formatting-syntax#custom-anchors)
+## Limits
+
+The experiment covers Chrome and emulated mobile viewports. Panel labels provide the dependable way to explore the tested GitHub README. Links to hidden content and image-based toggles depend on the rendered page's behavior. [GitHub collapsed sections](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections) · [GitHub custom anchors](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting/basic-writing-and-formatting-syntax#custom-anchors)
+
+[Specimen artwork](assets/) · [Back to README Lab](../../README.md)
