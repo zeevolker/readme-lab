@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" role="img" aria-labelledby="title">
+  <title id="title">Solar survey</title>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0v16" fill="none" stroke="#C6B797" stroke-width=".6"/>
+    </pattern>
+    <pattern id="lines" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 2h7" stroke="#2346B1" stroke-width="1.5"/>
+    </pattern>
+    <clipPath id="sun"><circle cx="245" cy="153" r="96"/></clipPath>
+  </defs>
+  <rect width="720" height="320" fill="#F6EFDB"/>
+  <path d="M30 28h660v264H30z" fill="url(#grid)" stroke="#908468" stroke-width=".7"/>
+  <path d="M30 217h660M397 28v264M30 65h660" fill="none" stroke="#908468" stroke-width=".7"/>
+  <circle cx="245" cy="153" r="112" fill="none" stroke="#2346B1" stroke-width="1" stroke-dasharray="2 5"/>
+  <circle cx="245" cy="153" r="96" fill="#2346B1"/>
+  <g clip-path="url(#sun)">
+    <path d="M149 153h192v96H149z" fill="#F6EFDB"/>
+    <path d="M149 153h192v96H149z" fill="url(#lines)"/>
+    <path d="M133 153h224" stroke="#F6EFDB" stroke-width="2"/>
+  </g>
+  <path d="M101 153h23m-12-11v22M245 32v14M354 153h20m-10-10v20" fill="none" stroke="#2346B1"/>
+  <g fill="#2346B1">
+    <path d="M432 91h110v46H432zM432 148h196v19H432zM432 178h62v15h-62z"/>
+    <path d="M571 249h28v14h-28zM607 249h28v14h-28zM643 249h14v14h-14z"/>
+  </g>
+  <path d="M558 91h70v46h-70zM507 178h33v15h-33z" fill="#DF633E"/>
+  <circle cx="397" cy="217" r="5" fill="#DF633E"/>
+  <path d="M46 81v42m0 141v12h38M676 44v21" fill="none" stroke="#2346B1" stroke-width="2"/>
+</svg>

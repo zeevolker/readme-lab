@@ -60,4 +60,6 @@ A tetap rata tengah pada setiap baris. B mempertahankan sel gabungan dan ukuran 
 
 Ganti satu modul di `assets/` dengan mempertahankan rasio SVG dan atribut ukurannya. Setiap posisi menunjuk ke file sendiri. Isi tabel dapat diubah langsung di README.
 
-GitHub memproses dan menyaring HTML sebelum menampilkan README. Periksa apakah `align`, `valign`, `colspan`, `rowspan`, serta `width` dan `height` (terutama `width="72%"`) dipertahankan atau diterapkan berbeda. Periksa juga apakah tabel bergulir secara lokal atau membuat halaman melebar. Perilaku EXP-003 di GitHub belum diuji. [Dokumentasi GitHub Markup](https://github.com/github/markup#github-markup)
+GitHub memproses dan menyaring HTML sebelum menampilkan README. Periksa apakah `align`, `valign`, `colspan`, `rowspan`, serta `width` dan `height` (terutama `width="72%"`) dipertahankan atau diterapkan berbeda. Periksa juga apakah tabel bergulir secara lokal atau membuat halaman melebar. [Dokumentasi GitHub Markup](https://github.com/github/markup#github-markup)
+
+**Verifikasi project owner di GitHub.** Di desktop, susunan inline, sel tabel gabungan, dan perataan asimetris lulus. Di mobile, wrapping alami, tabel tanpa overflow, serta proporsi dan perataan lulus.

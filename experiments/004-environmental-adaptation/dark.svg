@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" role="img" aria-labelledby="title">
+  <title id="title">Night current</title>
+  <defs>
+    <linearGradient id="current" x1="50" y1="251" x2="653" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39BFB7"/>
+      <stop offset=".53" stop-color="#8B71FF"/>
+      <stop offset="1" stop-color="#E5B3FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="320" fill="#111426"/>
+  <g fill="none" stroke="#605D8F" stroke-width="1">
+    <path d="M34 259C136 203 183 100 281 124c65 16 72 87 150 97 82 11 120-57 162-106 21-25 51-49 92-59"/>
+    <path d="M35 276c98-53 157-143 251-119 66 17 73 73 145 78 92 6 133-55 174-101 21-24 45-48 80-56"/>
+    <path d="M49 228c85-51 132-121 201-117 85 5 112 93 182 98 67 5 104-46 153-114 22-31 51-59 99-65"/>
+  </g>
+  <path d="M41 266C138 200 185 98 282 132c62 22 75 75 149 84 100 11 133-52 170-99 21-27 47-53 86-67-36 21-55 53-72 84-36 66-102 124-189 111-79-12-99-67-152-85-85-30-136 63-233 106z" fill="url(#current)"/>
+  <path d="M41 266C138 200 185 98 282 132c62 22 75 75 149 84 100 11 133-52 170-99 21-27 47-53 86-67" fill="none" stroke="#DBD5FF" stroke-width="1.2"/>
+  <g transform="rotate(-28 462 116)" fill="none">
+    <ellipse cx="462" cy="116" rx="112" ry="49" stroke="#9B89E2" stroke-width="1"/>
+    <ellipse cx="462" cy="116" rx="92" ry="32" stroke="#5C5692" stroke-width="1"/>
+    <circle cx="566" cy="98" r="5" fill="#E5B3FF"/>
+  </g>
+  <circle cx="460" cy="116" r="15" fill="#A499FB"/>
+  <circle cx="460" cy="116" r="8" fill="#111426"/>
+  <g fill="#C1FAEE">
+    <circle cx="144" cy="81" r="2.5"/><circle cx="177" cy="60" r="1.5"/><circle cx="116" cy="132" r="1.5"/>
+    <circle cx="319" cy="59" r="2"/><circle cx="611" cy="261" r="2.5"/><circle cx="665" cy="244" r="1.5"/>
+  </g>
+</svg>
