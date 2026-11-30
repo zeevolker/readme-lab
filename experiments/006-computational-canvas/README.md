@@ -7187,7 +7187,11 @@ A tube follows a (2, 3) torus knot, winding twice around the torus and three tim
 
 ## Findings
 
-GitHub documents an STL fence for interactive 3D models in Markdown and a native viewer for standalone STL files. The behavior of this specimen through either route has yet to be verified on GitHub. [STL in Markdown](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams#creating-stl-3d-models) · [Native 3D file viewer](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files#3d-file-viewer)
+The torus knot rendered on GitHub both inside the README and in the standalone viewer. Desktop drag rotated the object and zoom changed its size. The standalone viewer also rendered Wireframe mode. Manual checks confirmed rendering, rotation, and zoom.
+
+In Chrome mobile emulation at 390 and 360 px, touch drag scrolled the page and pinch zoomed the page. Neither gesture controlled the model. No horizontal overflow was observed at the tested desktop and mobile widths. The embedded model took about 22–30 seconds to render in successful runs, and two attempts to open the README returned HTTP 503. The cause was not established.
+
+[STL in Markdown](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams#creating-stl-3d-models) · [Native 3D file viewer](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files#3d-file-viewer)
 
 ## Limits
 

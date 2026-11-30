@@ -26,6 +26,7 @@ A README is both a document and a surface with rules of its own. Working within 
 | [EXP-004 — Environmental Adaptation](experiments/004-environmental-adaptation/README.md) | Image selection by browser color preference |
 | [EXP-005 — Nonlinear Experience](experiments/005-nonlinear-experience/README.md) | Collapsible panels, keyboard interaction, and anchors |
 | [EXP-006 — Computational Canvas](experiments/006-computational-canvas/README.md) | Native 3D rendering with an STL fence and the GitHub file viewer |
+| [EXP-007 — Network Topology](experiments/007-network-topology/README.md) | Cycles, clusters, and visual hierarchy in Mermaid |
 
 ## Method and scope
 
