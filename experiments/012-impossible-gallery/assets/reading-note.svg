@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="268" height="104" viewBox="0 0 268 104" role="img" aria-labelledby="title desc">
+<title id="title">Reading note</title>
+<desc id="desc">Follow the line from crease to orbit to field.</desc>
+<rect width="268" height="104" fill="#142CBF"/>
+<path d="M24 35H244M24 88H244" stroke="#F3F0E6" opacity=".55"/>
+<text x="24" y="25" fill="#F3F0E6" font-family="monospace" font-size="16" font-weight="bold">READING NOTE</text>
+<text x="24" y="65" fill="#F3F0E6" font-family="monospace" font-size="16" font-weight="bold">CREASE / ORBIT / FIELD</text>
+<circle cx="236" cy="20" r="5" fill="#C93925" stroke="#F3F0E6" stroke-width="1.5"/>
+</svg>

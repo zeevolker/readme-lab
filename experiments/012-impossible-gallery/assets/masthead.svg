@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="322" viewBox="0 0 960 322" role="img" aria-labelledby="title desc">
+<title id="title">The Impossible Gallery</title>
+<desc id="desc">Two lines of block lettering on cobalt, beside a tilted orbital mark.</desc>
+<rect width="960" height="322" fill="#142CBF"/>
+<path d="M31 45H929M31 297H929M730 173V278" fill="none" stroke="#F3F0E6" opacity=".48"/>
+<text x="32" y="32" fill="#F3F0E6" font-family="monospace" font-size="22" font-weight="bold">THE</text>
+<path d="M2.5 .4V7" transform="translate(35 67) scale(14)" fill="none" stroke="#F3F0E6" stroke-width="1.38" stroke-linejoin="bevel"/>
+<path d="M.35 7V.4H.7L2.5 3.2 4.3 .4H4.65V7" transform="translate(127 67) scale(14)" fill="none" stroke="#F3F0E6" stroke-width="1.38" stroke-linejoin="bevel"/>
+<path d="M.4 7V.4H3.55L4.6 1.45V3.1L3.55 4.15H.4" transform="translate(219 67) scale(14)" fill="none" stroke="#F3F0E6" stroke-width="1.38" stroke-linejoin="bevel"/>
+<path d="M1.45 .4H3.55L4.6 1.45V5.95L3.55 7H1.45L.4 5.95V1.45Z" transform="translate(311 67) scale(14)" fill="none" stroke="#F3F0E6" stroke-width="1.38" stroke-linejoin="bevel"/>
+<path d="M4.55 1.3L3.65 .4H1.4L.4 1.4V2.65L1.42 3.65H3.6L4.6 4.65V6L3.6 7H1.35L.4 6.05" transform="translate(403 67) scale(14)" fill="none" stroke="#F3F0E6" stroke-width="1.38" stroke-linejoin="bevel"/>
+<path d="M4.55 1.3L3.65 .4H1.4L.4 1.4V2.65L1.42 3.65H3.6L4.6 4.65V6L3.6 7H1.35L.4 6.05" transform="translate(495 67) scale(14)" fill="none" stroke="#F3F0E6" stroke-width="1.38" stroke-linejoin="bevel"/>
+<path d="M2.5 .4V7" transform="translate(587 67) scale(14)" fill="none" stroke="#F3F0E6" stroke-width="1.38" stroke-linejoin="bevel"/>
+<path d="M.4 7V.4H3.6L4.6 1.25V2.55L3.55 3.5H.4M3.55 3.5L4.6 4.45V6.15L3.6 7H.4" transform="translate(679 67) scale(14)" fill="none" stroke="#F3F0E6" stroke-width="1.38" stroke-linejoin="bevel"/>
+<path d="M.4 .4V7H4.6" transform="translate(771 67) scale(14)" fill="none" stroke="#F3F0E6" stroke-width="1.38" stroke-linejoin="bevel"/>
+<path d="M4.6 .4H.4V7H4.6M.4 3.7H3.9" transform="translate(863 67) scale(14)" fill="none" stroke="#F3F0E6" stroke-width="1.38" stroke-linejoin="bevel"/>
+<path d="M4.5 1.3L3.6 .4H1.45L.4 1.45V5.95L1.45 7H3.62L4.6 6.05V4H2.85" transform="translate(35 180) scale(13)" fill="none" stroke="#F3F0E6" stroke-width="1.38" stroke-linejoin="bevel"/>
+<path d="M.3 7V2.2L2.5 .4 4.7 2.2V7M.4 4.7H4.6" transform="translate(129 180) scale(13)" fill="none" stroke="#F3F0E6" stroke-width="1.38" stroke-linejoin="bevel"/>
+<path d="M.4 .4V7H4.6" transform="translate(223 180) scale(13)" fill="none" stroke="#F3F0E6" stroke-width="1.38" stroke-linejoin="bevel"/>
+<path d="M.4 .4V7H4.6" transform="translate(317 180) scale(13)" fill="none" stroke="#F3F0E6" stroke-width="1.38" stroke-linejoin="bevel"/>
+<path d="M4.6 .4H.4V7H4.6M.4 3.7H3.9" transform="translate(411 180) scale(13)" fill="none" stroke="#F3F0E6" stroke-width="1.38" stroke-linejoin="bevel"/>
+<path d="M.4 7V.4H3.55L4.6 1.45V2.8L3.55 3.85H.4M2.6 3.85L4.6 7" transform="translate(505 180) scale(13)" fill="none" stroke="#F3F0E6" stroke-width="1.38" stroke-linejoin="bevel"/>
+<path d="M.4 .4L2.5 3.8 4.6 .4M2.5 3.8V7" transform="translate(599 180) scale(13)" fill="none" stroke="#F3F0E6" stroke-width="1.38" stroke-linejoin="bevel"/>
+<ellipse cx="831" cy="226" rx="25" ry="55" transform="rotate(-24 831 226)" fill="none" stroke="#F3F0E6" opacity=".72"/>
+<ellipse cx="831" cy="226" rx="34" ry="50" transform="rotate(-24 831 226)" fill="none" stroke="#F3F0E6" opacity=".72"/>
+<ellipse cx="831" cy="226" rx="43" ry="45" transform="rotate(-24 831 226)" fill="none" stroke="#F3F0E6" opacity=".72"/>
+<ellipse cx="831" cy="226" rx="52" ry="40" transform="rotate(-24 831 226)" fill="none" stroke="#F3F0E6" opacity=".72"/>
+<ellipse cx="831" cy="226" rx="61" ry="35" transform="rotate(-24 831 226)" fill="none" stroke="#F3F0E6" opacity=".72"/>
+<ellipse cx="831" cy="226" rx="70" ry="30" transform="rotate(-24 831 226)" fill="none" stroke="#F3F0E6" opacity=".72"/>
+<circle cx="854" cy="204" r="12" fill="#C93925" stroke="#F3F0E6" stroke-width="2"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="225" viewBox="0 0 360 225" role="img" aria-labelledby="title desc">
+<title id="title">Fold</title>
+<desc id="desc">A cream field of ruled lines buckles along a diagonal crease.</desc>
+<rect width="360" height="225" fill="#F3F0E6"/>
+<text x="22" y="25" fill="#151514" font-family="monospace" font-size="19" font-weight="bold">02 / FOLD</text>
+<path d="M22 35H338M22 201H338" stroke="#151514" opacity=".42"/>
+<polyline points="25.00,180.00 34.00,148.00 25.00,100.00 25.00,67.00 25.00,48.00" fill="none" stroke="#C93925" stroke-width="2" />
+<polyline points="36.07,180.00 45.01,148.00 33.83,102.00 37.86,65.00 36.07,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="47.14,180.00 55.92,148.00 42.69,103.90 50.70,63.10 47.14,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="58.21,180.00 66.71,148.00 51.61,105.61 63.50,61.39 58.21,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="69.29,180.00 77.39,148.00 60.61,107.04 76.23,59.96 69.29,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="80.36,180.00 87.98,148.00 69.72,108.11 88.87,58.89 80.36,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="91.43,180.00 98.47,148.00 78.96,108.77 101.40,58.23 91.43,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="102.50,180.00 108.86,148.00 88.36,109.00 113.81,58.00 102.50,48.00" fill="none" stroke="#C93925" stroke-width="2" />
+<polyline points="113.57,180.00 119.18,148.00 97.93,108.77 126.08,58.23 113.57,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="124.64,180.00 129.43,148.00 107.71,108.11 138.19,58.89 124.64,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="135.71,180.00 139.62,148.00 117.69,107.04 150.13,59.96 135.71,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="146.79,180.00 149.76,148.00 127.91,105.61 161.89,61.39 146.79,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="157.86,180.00 159.86,148.00 138.36,103.90 173.46,63.10 157.86,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="168.93,180.00 169.94,148.00 149.05,102.00 184.83,65.00 168.93,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="180.00,180.00 180.00,148.00 160.00,100.00 196.00,67.00 180.00,48.00" fill="none" stroke="#C93925" stroke-width="2" />
+<polyline points="191.07,180.00 190.06,148.00 171.20,98.00 206.97,69.00 191.07,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="202.14,180.00 200.14,148.00 182.64,96.10 217.74,70.90 202.14,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="213.21,180.00 210.24,148.00 194.34,94.39 228.32,72.61 213.21,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="224.29,180.00 220.38,148.00 206.27,92.96 238.70,74.04 224.29,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="235.36,180.00 230.57,148.00 218.42,91.89 248.90,75.11 235.36,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="246.43,180.00 240.82,148.00 230.79,91.23 258.94,75.77 246.43,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="257.50,180.00 251.14,148.00 243.36,91.00 268.81,76.00 257.50,48.00" fill="none" stroke="#C93925" stroke-width="2" />
+<polyline points="268.57,180.00 261.53,148.00 256.10,91.23 278.55,75.77 268.57,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="279.64,180.00 272.02,148.00 269.00,91.89 288.16,75.11 279.64,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="290.71,180.00 282.61,148.00 282.04,92.96 297.66,74.04 290.71,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="301.79,180.00 293.29,148.00 295.18,94.39 307.07,72.61 301.79,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="312.86,180.00 304.08,148.00 308.41,96.10 316.42,70.90 312.86,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="323.93,180.00 314.99,148.00 321.69,98.00 325.72,69.00 323.93,48.00" fill="none" stroke="#142CBF" stroke-width="1.2" />
+<polyline points="335.00,180.00 326.00,148.00 335.00,100.00 335.00,67.00 335.00,48.00" fill="none" stroke="#C93925" stroke-width="2" />
+<path d="M25 180Q180 198 335 180M25 48Q180 29 335 48" fill="none" stroke="#151514" opacity=".42"/>
+</svg>
