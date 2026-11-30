@@ -40,11 +40,15 @@ The flowchart uses a top-to-bottom reading direction, two subgraphs, and seven n
 
 ## Findings
 
+**Verified with Reliability Limitations.** In a later manual desktop check on GitHub in dark mode, the original diagram displayed all seven nodes and both clusters. The screenshot shows distinct node shapes, custom colors, and line styles. Manual interaction confirmed that zoom, pan, and reset worked in GitHub's native viewer.
+
+Earlier manual and automated checks had shown “Unable to render rich display.” In both automated runs, all five [diagnostic controls](diagnostics.md) fell back to Mermaid source, including the two-node baseline. The original diagram also fell back. In the public comparison, two flowcharts and the Journey diagram fell back, while the Gantt chart rendered. The HTML page and viewer returned HTTP 200 in the controlled runs. Earlier automated attempts also recorded HTTP 503.
+
 In local Chrome, Mermaid 11.12.2 rendered all seven labels, eleven edges, and both clusters in its default and dark themes at 900, 390, and 360 px. Node labels did not overlap, and the diagram did not overflow horizontally. The smallest apparent node text at 360 px was about 13.5 px. The lowest measured node-label contrast was 11.7:1.
 
 ## Limits
 
-GitHub documents Mermaid fences in Markdown. The layout, theme colors, and styling of this specimen have yet to be verified on GitHub. A narrower view can scale the whole diagram, including its labels. Graph positions are computed by the layout engine. [GitHub Mermaid support](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams#creating-mermaid-diagrams) · [Mermaid flowchart syntax](https://mermaid.js.org/syntax/flowchart.html)
+The cause of the earlier failures remains unverified. Mobile rendering, label readability, and viewer interaction on GitHub remain unverified. A narrower view can scale the whole diagram, including its labels. Graph positions are computed by the layout engine. [GitHub Mermaid support](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams#creating-mermaid-diagrams) · [Mermaid flowchart syntax](https://mermaid.js.org/syntax/flowchart.html)
 
 ## Source
 
