@@ -25,3 +25,4 @@ Jalankan dari root laboratorium dengan Python dan Pillow.
 ## Eksperimen lanjutan
 
 - [EXP-002 — Morphogenesis](experiments/002-morphogenesis/README.md)
+- [EXP-003 — Breaking the Grid](experiments/003-breaking-the-grid/README.md)
