@@ -1,0 +1,71 @@
+name: EXP-009 — Advance the artifact
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the next generation to the default branch
+        type: boolean
+        required: false
+        default: false
+
+permissions: {}
+
+defaults:
+  run:
+    shell: bash
+
+concurrency:
+  group: exp-009-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    if: ${{ !inputs.publish }}
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Open the dispatched revision
+        run: |
+          git init -q .
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          git fetch --no-tags --depth=1 origin "$GITHUB_SHA"
+          git -c advice.detachedHead=false checkout --detach FETCH_HEAD
+      - name: Advance one generation locally
+        run: |
+          python3 experiments/009-autonomous-artifact/generate.py | tee -a "$GITHUB_STEP_SUMMARY"
+          git diff --check -- experiments/009-autonomous-artifact
+          git diff --stat -- experiments/009-autonomous-artifact
+          git status --short --untracked-files=all
+          sha256sum experiments/009-autonomous-artifact/{state.json,artwork.svg}
+
+  publish:
+    if: >-
+      ${{ inputs.publish && github.actor == github.repository_owner
+          && github.triggering_actor == github.repository_owner
+          && github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - name: Open the latest default-branch state
+        run: |
+          git init -q .
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          git fetch --no-tags --depth=1 origin "$GITHUB_REF"
+          git -c advice.detachedHead=false checkout --detach FETCH_HEAD
+      - name: Advance one generation locally
+        run: |
+          python3 experiments/009-autonomous-artifact/generate.py | tee -a "$GITHUB_STEP_SUMMARY"
+          git diff --check -- experiments/009-autonomous-artifact
+      - name: Publish state and artwork together
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          experiment=experiments/009-autonomous-artifact
+          git add -- "$experiment/state.json" "$experiment/artwork.svg"
+          git diff --cached --check
+          git -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m 'experiment: advance EXP-009 artifact'
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' \
+            push origin "HEAD:$GITHUB_REF"

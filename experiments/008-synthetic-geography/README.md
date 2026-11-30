@@ -1187,11 +1187,19 @@ A seeded set of harmonics perturbs five elliptical coastlines. A smooth transect
 
 ## Findings
 
-Local validation confirmed closed, counterclockwise island rings and identical embedded and standalone data. GitHub documents both native map routes. Rendering and feature interaction for this specimen have yet to be verified on GitHub. [GeoJSON in Markdown](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams#creating-geojson-and-topojson-maps) · [Native map viewer](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files#mapping-geojson-and-topojson-files)
+**Verified with Limitations.** The embedded map and standalone viewer both rendered on GitHub in successful runs. Desktop drag and wheel zoom changed the embedded map. The viewer displayed the five islands, the route, and the observation points. It clustered nearby markers at narrower widths.
+
+In a later manual check, only West approach opened a popup. Central passage and South reach did not open popups in that check, for a partial result of one in three. The West approach popup showed the `marker-color` value `#7c3db5` while the marker remained blue. The cause of the other two outcomes remains unverified.
+
+[GeoJSON in Markdown](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams#creating-geojson-and-topojson-maps) · [Native map viewer](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files#mapping-geojson-and-topojson-files)
 
 ## Limits
 
-GitHub's Azure Maps transition notes say that custom icons and feature formatting were removed. The experiment uses the native geometry types and leaves the effect of the styling properties open for live testing. [GitHub's map renderer announcement](https://github.blog/changelog/2022-06-28-transitioning-from-mapbox-to-azure-maps/)
+The successful renders used the viewer's blue palette. The custom colors did not appear, and line width and opacity were not verified. Automated clicks on the tested polygon and route did not open popups.
+
+At 390 px, dragging panned the standalone map while pinch zoomed the browser page. Interaction at 360 px remains unverified. Some visits returned HTTP 200 and then showed source or a viewer error. The cause of those rendering failures remains unverified.
+
+[GitHub's map renderer announcement](https://github.blog/changelog/2022-06-28-transitioning-from-mapbox-to-azure-maps/)
 
 ## Source
 
