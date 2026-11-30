@@ -2,7 +2,7 @@
 
 Can an image animate inside a GitHub README without JavaScript in the artwork?
 
-[View the side-by-side specimen](../../README.md#exp-001--motion-without-javascript) · [Static version](../../assets/motion-static.svg)
+[View the side-by-side specimen in the main README](../../README.md) · [Static version](../../assets/motion-static.svg)
 
 ## Method
 
