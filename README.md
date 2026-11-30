@@ -27,3 +27,4 @@ Jalankan dari root laboratorium dengan Python dan Pillow.
 - [EXP-002 — Morphogenesis](experiments/002-morphogenesis/README.md)
 - [EXP-003 — Breaking the Grid](experiments/003-breaking-the-grid/README.md)
 - [EXP-004 — Environmental Adaptation](experiments/004-environmental-adaptation/README.md)
+- [EXP-005 — Nonlinear Experience](experiments/005-nonlinear-experience/README.md)

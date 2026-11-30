@@ -22,4 +22,15 @@ Chrome 158.0.8127.88 menampilkan blok HTML README di halaman lokal. Aset yang di
 
 Perubahan terjadi tanpa memuat ulang halaman atau mengubah markup. Saat kedua elemen source sengaja dibuat tidak cocok pada halaman uji terpisah, img memuat light.svg pada kedua preferensi. Ukuran file light.svg 1.657 byte dan dark.svg 1.840 byte.
 
-Untuk pengujian di GitHub, catat preferensi warna browser atau sistem dan pengaturan tema akun sebagai dua hal terpisah. Uji mode yang mengikuti sistem dan, bila tersedia, tema akun tetap yang berlawanan dengan sistem. Bandingkan tema antarmuka GitHub dengan file gambar yang benar-benar dipilih. EXP-004 belum diuji pada halaman GitHub aktual. [Dokumentasi pengaturan tema GitHub](https://docs.github.com/en/get-started/accessibility/managing-your-theme-settings)
+Untuk pengujian di GitHub, catat preferensi warna browser atau sistem dan pengaturan tema akun sebagai dua hal terpisah. Uji mode yang mengikuti sistem dan, bila tersedia, tema akun tetap yang berlawanan dengan sistem. Bandingkan tema antarmuka GitHub dengan file gambar yang benar-benar dipilih. [Dokumentasi pengaturan tema GitHub](https://docs.github.com/en/get-started/accessibility/managing-your-theme-settings)
+
+## Verifikasi project owner di GitHub
+
+| Preferensi sistem | Tema GitHub | Artwork |
+| --- | --- | --- |
+| Light | Light | Solar Survey |
+| Light | Dark | Solar Survey |
+| Dark | Light | Night Current |
+| Dark | Dark | Night Current |
+
+Perubahan tema GitHub tidak mengganti artwork. Pada lingkungan yang diuji, pilihan mengikuti preferensi warna sistem atau browser.
