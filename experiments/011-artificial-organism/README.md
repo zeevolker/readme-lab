@@ -5,7 +5,7 @@ A fictional research archive for a digital form that folds, expands, and returns
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/morphology-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/morphology-light.svg">
-  <img src="assets/morphology-light.svg" width="960" height="460" alt="Eleven nested contours fold around a central chamber in a slow loop.">
+  <img src="assets/morphology-light.svg" width="960" alt="Eleven nested contours fold around a central chamber in a slow loop.">
 </picture>
 
 [View the static morphology](assets/morphology-static.svg)
@@ -45,9 +45,11 @@ The [Python generator](generate.py) samples each contour at 72 points. Every key
 
 ## Findings and limits
 
-The full view introduces the silhouette before either panel opens. The anatomy plates and the four-frame sequence give the same geometry two different readings. On a narrow screen the smaller plate falls onto its own line, and labels inside the wide SVGs get smaller, so each panel also describes its contents in text.
+On GitHub in Chrome 158, both embedded SVGs morphed across two ten-second cycles. The outer contour returned to its starting geometry at each loop boundary. The browser's color preference selected the light or dark plate. When neither source matched in the browser test, the light fallback loaded. The static link opened a separate SVG of the first frame.
 
-In Chrome 158, the locally rendered README played both theme variants as embedded images. The outer contour changed length during the cycle and returned to its starting geometry at ten seconds. Both panels opened independently with a pointer, a tap, and the keyboard. The layout fit the tested widths of 1,440, 390, and 360 px. Each animated SVG is about 66 kB, and the still is about 12 kB. The combined specimen has yet to be tested on GitHub. Theme selection follows the browser setting and can differ from the GitHub account theme. The static link provides a still view of the opening frame.
+Both panels opened and closed independently with clicks, taps, and keyboard controls (Tab, Enter, and Space). The anatomy plates stayed right-aligned and wrapped onto separate lines on narrow screens. At 390 and 360 px, GitHub's original hero box stayed 460 px tall even as the visible artwork shrank. In the local refinement preview, the hero used its intrinsic ratio and the box followed the artwork height. The anatomy plates already scaled proportionally on GitHub.
+
+The GitHub tests verified the combination of embedded SMIL motion, path morphing, modular alignment, theme-aware artwork, and native disclosure. In the visual review, the repeating contours connect the hero, anatomy, and movement study. The result feels closer to an interactive editorial illustration within a document than a fully immersive exhibition. Small labels inside the wide SVGs are harder to read on mobile. Descriptions remain available as text. The GitHub interface theme and the browser's color preference can differ.
 
 Generate all six plates with `python generate.py`.
 
