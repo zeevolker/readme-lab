@@ -90,7 +90,15 @@ For the spatial extension, depth advances phase from 0 to 2π and raises the dis
 
 ## Findings and limits
 
-Local browser checks cover the SVG loop, light and dark image selection, and independent keyboard disclosure. The archive cards wrap in reading order on narrow screens. Transmission uses one taller aspect ratio across viewport sizes. The acid Decode plate and the text link target the visible Decode section. Both links scrolled to the section in the local browser preview. GitHub navigation for the plate and anchor awaits publication testing. Decode and Signal Surface follow one another vertically so the samples and viewer have room to scale. The native disclosures use the reader's GitHub theme. The chart and wireframe remain visible independently of the native STL renderer. The combined specimen and embedded viewer remain unverified on GitHub.
+**Synthesis Verified with Renderer Limits.** The composition passed Chrome validation on GitHub in both themes at 1440 × 900, 390 × 844, and 360 × 800. The archive stayed in one row on desktop and wrapped in reading order on mobile. Artwork selection followed the browser's color preference independently of the GitHub interface theme.
+
+Transmission completed two eight-second cycles with continuity at each loop boundary. The static transmission SVG loaded from its raw URL. Its GitHub file page returned HTTP 503 during testing.
+
+The acid Decode plate and the text link both scrolled to the visible Decode heading. All five disclosures worked independently with pointer, touch, and keyboard input. Multiple samples could be opened together and compared on the same amplitude scale.
+
+The embedded STL rendered at 360 × 800 in the README file view and was inconsistent in other conditions. The standalone native viewer rendered in five of six viewport-and-theme combinations. Desktop rotation and the zoom, reset, and Wireframe controls worked in successful tests. Mobile drag was inconsistent, and pinch left the model unchanged. The tests recorded page and interaction timeouts alongside cases where the viewer appeared. The causes remain unverified. The static wireframe stayed available.
+
+The README is about 327 kB and the standalone STL about 321 kB. The embedded fence repeats the standalone STL byte for byte, so the mesh accounts for most of the README payload. All assets reproduce deterministically. Creative review accepted the published composition.
 
 Run `python generate.py` to rebuild the plates, mesh, and README from the [source template](README.source.md).
 
