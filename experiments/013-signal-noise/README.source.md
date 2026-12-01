@@ -90,7 +90,7 @@ For the spatial extension, depth advances phase from 0 to 2π and raises the dis
 
 ## Findings and limits
 
-**Synthesis Verified with Renderer Limits.** The composition passed Chrome validation on GitHub in both themes at 1440 × 900, 390 × 844, and 360 × 800. The archive stayed in one row on desktop and wrapped in reading order on mobile. Artwork selection followed the browser's color preference independently of the GitHub interface theme.
+**Synthesis Verified with Renderer Limits.** In the initial automated Chrome validation on GitHub, the composition passed in both themes at 1440 × 900, 390 × 844, and 360 × 800. The archive stayed in one row on desktop and wrapped in reading order on mobile. Artwork selection followed the browser's color preference independently of the GitHub interface theme.
 
 Transmission completed two eight-second cycles with continuity at each loop boundary. The static transmission SVG loaded from its raw URL. Its GitHub file page returned HTTP 503 during testing.
 
@@ -99,6 +99,12 @@ The acid Decode plate and the text link both scrolled to the visible Decode head
 The embedded STL rendered at 360 × 800 in the README file view and was inconsistent in other conditions. The standalone native viewer rendered in five of six viewport-and-theme combinations. Desktop rotation and the zoom, reset, and Wireframe controls worked in successful tests. Mobile drag was inconsistent, and pinch left the model unchanged. The tests recorded page and interaction timeouts alongside cases where the viewer appeared. The causes remain unverified. The static wireframe stayed available.
 
 The README is about 327 kB and the standalone STL about 321 kB. The embedded fence repeats the standalone STL byte for byte, so the mesh accounts for most of the README payload. All assets reproduce deterministically. Creative review accepted the published composition.
+
+**Project owner validation.** In a separate hands-on desktop Chrome session, 41 checks passed, with zero failures or partial results. Ten mobile checks were outside the session. All desktop categories passed, covering visual presentation, animation, navigation, Decode, both STL viewers, and environmental adaptation.
+
+The owner verified desktop interaction directly, including mouse-drag rotation and scroll zoom for the embedded STL, native rotation and zoom controls, Solid, Surface Angle, and Wireframe modes, reset view, and the static Transmission link. The initial embedded load took an estimated 5–10 seconds. A subsequent refresh felt faster, and the cause of that difference remains unknown. Standalone STL load time was unmeasured.
+
+The cross-theme test showed selective environmental adaptation. With GitHub's interface dark and the browser or system color preference set to light, SIGNAL, NOISE, the 02 / Noise archive plate, and the 03 / Interference archive plate displayed light variants. Transmission kept its dark background, and the Decode navigation plate stayed acid lime. The adaptive plates followed the browser preference, and the artwork remained readable in the tested combination.
 
 Run `python generate.py` to rebuild the plates, mesh, and README from the [source template](README.source.md).
 
