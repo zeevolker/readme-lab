@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="214" viewBox="0 0 960 214" role="img" aria-labelledby="title">
+<title id="title">SIGNAL.</title>
+<rect width="960" height="214" fill="#111111"/>
+<text x="23" y="24" fill="#C9FA35" font-family="monospace" font-size="18" font-weight="bold">README LAB / EXP.013</text>
+<text x="735" y="24" fill="#EDEDE5" font-family="monospace" font-size="18" font-weight="bold">TRANSMISSION STUDY</text>
+<path d="M22 38H938" stroke="#EDEDE5" opacity=".65"/>
+<path d="M4.75 1.35L3.8 .5H1.6L.6 1.45V2.7L1.65 3.7H3.8L4.8 4.7V6L3.8 7H1.6L.6 6.05" transform="translate(27 56) scale(19)" fill="none" stroke="#EDEDE5" stroke-width="1.85" stroke-linejoin="bevel"/>
+<path d="M2.7 .5V7" transform="translate(161.9 56) scale(19)" fill="none" stroke="#EDEDE5" stroke-width="1.85" stroke-linejoin="bevel"/>
+<path d="M4.7 1.45L3.8 .5H1.65L.6 1.55V5.95L1.65 7H3.8L4.8 6V4.05H3" transform="translate(296.8 56) scale(19)" fill="none" stroke="#EDEDE5" stroke-width="1.85" stroke-linejoin="bevel"/>
+<path d="M.6 7V.5H1L4.4 7H4.8V.5" transform="translate(431.7 56) scale(19)" fill="none" stroke="#EDEDE5" stroke-width="1.85" stroke-linejoin="bevel"/>
+<path d="M.6 7V2.2L2.7 .5 4.8 2.2V7M.6 4.65H4.8" transform="translate(566.6 56) scale(19)" fill="none" stroke="#EDEDE5" stroke-width="1.85" stroke-linejoin="bevel"/>
+<path d="M.6 .5V7H4.8" transform="translate(701.5 56) scale(19)" fill="none" stroke="#EDEDE5" stroke-width="1.85" stroke-linejoin="bevel"/>
+<rect x="836.4" y="170" width="19" height="19" rx="2" fill="#EDEDE5"/>
+</svg>

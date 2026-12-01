@@ -32,6 +32,7 @@ A README is both a document and a surface with rules of its own. Working within 
 | [EXP-010 — Temporal Identity](experiments/010-temporal-identity/README.md) | Four visual phases generated from UTC time slots |
 | [EXP-011 — Anatomy of an Artificial Organism](experiments/011-artificial-organism/README.md) | A fictional anatomy archive combining motion, modular layout, themes, and disclosure |
 | [EXP-012 — The Impossible Gallery](experiments/012-impossible-gallery/README.md) | A digital exhibition built from kinetic type, generative plates, and native navigation |
+| [EXP-013 — SIGNAL / NOISE](experiments/013-signal-noise/README.md) | Animated transmission, discrete disturbance states, and a spatial signal surface |
 
 ## Method and scope
 
